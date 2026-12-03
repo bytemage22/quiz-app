@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notebook Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="notebook">
+
+    <header class="header">
+      <p class="small-note">MY LITTLE KNOWLEDGE TEST</p>
+      <h1>Quiz Time!</h1>
+      <p class="subtitle">Think carefully. You've got this.</p>
+    </header>
+
+    <section class="quiz-container">
+
+      <div class="quiz-info">
+        <span id="question-counter">Question 1 / 10</span>
+        <span id="score">Score: 0</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress-bar"></div>
+      </div>
+
+      <div class="question-card">
+        <p class="question-label">QUESTION</p>
+        <h2 id="question">Your question will appear here...</h2>
+      </div>
+
+      <div id="options-container" class="options-container">
+          <!-- JavaScript will generate answer buttons here -->
+      </div>
+
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+
+      <button id="next-btn" class="next-btn" disabled>
+        Next Question →
+      </button>
+
+    </section>
+
+    <dialog id="results-modal" class="results-modal">
+      <div class="modal-content">
+        <p class="small-note">QUIZ COMPLETED!</p>
+        <h2>Well Done!</h2>
+        <p>Your final score:</p>
+        <p id="final-score" class="final-score">0 / 10</p>
+        <button id="restart-btn" class="restart-btn">
+          ↻ Try Again
+        </button>
+      </div>
+    </dialog>
+
+    <footer>
+      <p>Made with curiosity & a little creativity ✎</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
